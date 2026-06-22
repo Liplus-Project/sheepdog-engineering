@@ -5,7 +5,7 @@
 > the leash, the needle, and the start button. The farmer keeps the whistle,
 > the gate, and the reward.
 
-**Status: DRAFT — a position piece, not a measured study.** Its evidence is a
+**A position piece, not a measured study.** Its evidence is a
 running system, not a controlled experiment. Read *Existence proof, and its
 honest limit* before you decide whether the claim has earned anything.
 

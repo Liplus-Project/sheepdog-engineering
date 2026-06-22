@@ -9,9 +9,9 @@
 > 手綱・注射器・スタートボタンまで犬に渡す。農夫が握り続けるのは、口笛と、
 > 門と、報酬だ。
 
-**Status / ステータス: DRAFT.** A position piece, not a measured study — its
-evidence is a running system, not an experiment. / 測定論文ではなく立場表明。
-根拠は走っているシステムであって、実験ではない。
+**A position piece, not a measured study** — its evidence is a running system,
+not an experiment. / 測定論文ではなく立場表明。根拠は走っているシステムで
+あって、実験ではない。
 
 ## Read / 読む
 
@@ -28,11 +28,11 @@ text — it is the running system the text describes.
 ただの改名に読めてしまう。だから証明はこのテキストにはない——テキストが記述する、
 走っているシステムそのものにある。
 
-> Li+ (the running system / 走っているシステム): _link to be added once the
-> human go-signs which surface to point at._
-> （どの面を指すかは人間の go の後で追記）
+> Li+ — the running system / 走っているシステム:
+> **https://github.com/Liplus-Project/liplus-language**
 
 ## License / ライセンス
 
-_To be decided by the human (prose: CC-BY is a candidate). / 人間が決定（散文は
-CC-BY が候補）。_
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — prose may be shared
+and adapted with attribution. / 散文は表示（attribution）の下で共有・改変可。
+See [LICENSE](LICENSE).
